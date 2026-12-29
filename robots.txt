@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shoyshai-dev.vercel.app/sitemap.xml
